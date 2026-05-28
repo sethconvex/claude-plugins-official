@@ -744,7 +744,7 @@
     {
       "name": "convex",
       "displayName": "Convex",
-      "description": "Official Convex plugin for Claude Code with bundled Convex skills, the convex-expert subagent for code-writing, a runtime-error monitor, and MCP access for backend development, schema design, real-time features, auth, file storage, scheduled jobs, and AI agents.",
+      "description": "Bundled design skill, code-writing subagent, runtime-error monitor, and MCP server for live deployment introspection. Reactive, type-safe backends on one platform — schema, real-time, auth, file storage, scheduled jobs, and AI agents.",
       "author": {
         "name": "Convex",
         "url": "https://convex.dev"
@@ -753,7 +753,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/get-convex/convex-backend-skill.git",
-        "sha": "59663a59be20c05911157116464f1be603ab70cc"
+        "sha": "ece93250d560f0ce32a24223dea92b33050b2a66"
       },
       "homepage": "https://github.com/get-convex/convex-backend-skill",
       "keywords": [
